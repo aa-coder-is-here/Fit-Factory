@@ -1,0 +1,1 @@
+export const LogoText = "Fit Factory"
